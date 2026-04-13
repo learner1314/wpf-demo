@@ -1,0 +1,19 @@
+<Application x:Class="Demo7_LearnEnterpriseWorkbench.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Demo7_LearnEnterpriseWorkbench">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/HandyControl;component/Themes/SkinDefault.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/HandyControl;component/Themes/Theme.xaml"/>
+                <!-- 方案 A（保留，不启用）：集中模板字典 -->
+                <!-- <ResourceDictionary Source="Resources/Templates/ViewTemplates.xaml"/> -->
+
+                <!-- 方案 B（当前启用）：按命名约定自动注册模板，此处无需配置 -->
+                <!-- 视图 DataTemplate 写在 MainWindow.xaml 的 Window.Resources 中 -->
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+

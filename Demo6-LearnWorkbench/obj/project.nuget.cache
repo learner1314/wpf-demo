@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "uw42hQU2B9k=",
+  "success": true,
+  "projectFilePath": "E:\\project\\wpf\\WpfApp1\\Demo6-LearnWorkbench\\Demo6-LearnWorkbench.csproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\Administrator\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "D:\\Users\\Administrator\\.nuget\\packages\\handycontrol\\3.5.1\\handycontrol.3.5.1.nupkg.sha512",
+    "D:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.5\\microsoft.extensions.dependencyinjection.10.0.5.nupkg.sha512",
+    "D:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

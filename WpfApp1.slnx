@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Demo1-LearnXaml/Demo1-LearnXaml.csproj" Id="2bbb4141-be07-4e64-86d8-ba383053b842" />
+  <Project Path="demo2-LearnDataBing/demo2-LearnDataBing.csproj" Id="603f47b3-1474-4b98-a75d-81ed88f01bff" />
+  <Project Path="Demo3-LearnCommunityToolkit.Mvvm/Demo3-LearnCommunityToolkit.Mvvm.csproj" Id="1e02bc86-f44f-4881-aed7-44c385ac9398" />
+  <Project Path="Demo4-LearnDependencyInjection/Demo4-LearnDependencyInjection.csproj" Id="9943cb2b-8046-494c-bdcc-291e37dddfd1" />
+  <Project Path="Demo5-LearnHandyControl/Demo5-LearnHandyControl.csproj" Id="370efa2f-421b-4385-a553-7b3b24bcf494" />
+  <Project Path="Demo6-LearnWorkbench/Demo6-LearnWorkbench.csproj" Id="b77120e3-3cc7-4369-b606-7213f70ac1e0" />
+  <Project Path="Demo7-LearnEnterpriseWorkbench/Demo7-LearnEnterpriseWorkbench.csproj" />
+  <Project Path="WpfApp1/WpfApp1.csproj" Id="3d8f9ce1-16ed-4702-b31e-2a2db0bfdd94" />
+</Solution>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "soMRTqW/v54=",
+  "success": true,
+  "projectFilePath": "E:\\project\\wpf\\WpfApp1\\Demo4-LearnDependencyInjection\\Demo4-LearnDependencyInjection.csproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\Administrator\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "D:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.5\\microsoft.extensions.dependencyinjection.10.0.5.nupkg.sha512",
+    "D:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

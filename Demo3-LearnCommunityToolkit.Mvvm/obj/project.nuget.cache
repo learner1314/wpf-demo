@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pUFudFoae70=",
+  "success": true,
+  "projectFilePath": "E:\\project\\wpf\\WpfApp1\\Demo3-LearnCommunityToolkit.Mvvm\\Demo3-LearnCommunityToolkit.Mvvm.csproj",
+  "expectedPackageFiles": [
+    "D:\\Users\\Administrator\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}
