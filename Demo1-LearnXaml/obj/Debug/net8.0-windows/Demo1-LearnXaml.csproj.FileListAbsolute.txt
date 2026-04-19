@@ -18,3 +18,4 @@ E:\project\wpf\WpfApp1\Demo1-LearnXaml\obj\Debug\net8.0-windows\refint\Demo1-Lea
 E:\project\wpf\WpfApp1\Demo1-LearnXaml\obj\Debug\net8.0-windows\Demo1-LearnXaml.pdb
 E:\project\wpf\WpfApp1\Demo1-LearnXaml\obj\Debug\net8.0-windows\Demo1-LearnXaml.genruntimeconfig.cache
 E:\project\wpf\WpfApp1\Demo1-LearnXaml\obj\Debug\net8.0-windows\ref\Demo1-LearnXaml.dll
+E:\project\wpf\WpfApp1\Demo1-LearnXaml\obj\Debug\net8.0-windows\Demo1-LearnXaml.sourcelink.json

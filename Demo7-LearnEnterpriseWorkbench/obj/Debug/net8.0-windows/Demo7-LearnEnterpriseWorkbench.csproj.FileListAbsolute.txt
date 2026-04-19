@@ -33,3 +33,4 @@ E:\project\wpf\WpfApp1\Demo7-LearnEnterpriseWorkbench\obj\Debug\net8.0-windows\V
 E:\project\wpf\WpfApp1\Demo7-LearnEnterpriseWorkbench\obj\Debug\net8.0-windows\Views\Pages\SystemSettingsView.g.cs
 E:\project\wpf\WpfApp1\Demo7-LearnEnterpriseWorkbench\obj\Debug\net8.0-windows\Views\Pages\UserCenterView.g.cs
 E:\project\wpf\WpfApp1\Demo7-LearnEnterpriseWorkbench\obj\Debug\net8.0-windows\Resources\Templates\ViewTemplates.baml
+E:\project\wpf\WpfApp1\Demo7-LearnEnterpriseWorkbench\obj\Debug\net8.0-windows\Demo7-LearnEnterpriseWorkbench.sourcelink.json

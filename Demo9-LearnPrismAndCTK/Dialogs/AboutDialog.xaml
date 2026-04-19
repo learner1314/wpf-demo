@@ -1,0 +1,84 @@
+<UserControl x:Class="Demo9_LearnPrismAndCTK.Dialogs.AboutDialog"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:prism="http://prismlibrary.com/"
+             Width="420"
+             d:DesignHeight="220"
+             d:DesignWidth="420"
+             prism:ViewModelLocator.AutoWireViewModel="True"
+             mc:Ignorable="d">
+    <Border Padding="20" Background="White">
+        <StackPanel>
+            <TextBlock Margin="0,0,0,8"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Text="{Binding Title}" />
+            <TextBlock Margin="0,0,0,16"
+                       Foreground="#555"
+                       Text="与 Demo7 企业工作台功能对齐：Prism 负责区域导航、模块、事件聚合器与对话框服务；ViewModel 侧用 CommunityToolkit.Mvvm 简化属性与命令。"
+                       TextWrapping="Wrap" />
+            <TextBlock Margin="0,0,0,4"
+                       Foreground="#333"
+                       Text="备注（确定后保存到系统设置；超长或含敏感字符会分行提示，仍可继续输入）"
+                       TextWrapping="Wrap" />
+            <TextBox Margin="0,0,0,4"
+                     MinHeight="72"
+                     AcceptsReturn="True"
+                     Text="{Binding NoteDraft,
+                                    UpdateSourceTrigger=PropertyChanged,
+                                    ValidatesOnNotifyDataErrors=True}"
+                     TextWrapping="Wrap"
+                     VerticalScrollBarVisibility="Auto">
+                <TextBox.Style>
+                    <Style BasedOn="{StaticResource {x:Type TextBox}}" TargetType="TextBox">
+                        <!-- 默认 ErrorTemplate 画在 AdornerLayer，不参与布局，易与下方重叠；改为仅占位，错误文案用下面 TextBlock 排进 StackPanel -->
+                        <Setter Property="Validation.ErrorTemplate">
+                            <Setter.Value>
+                                <ControlTemplate>
+                                    <AdornedElementPlaceholder />
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                        <Style.Triggers>
+                            <Trigger Property="Validation.HasError" Value="True">
+                                <Setter Property="BorderBrush" Value="#C62828" />
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </TextBox.Style>
+            </TextBox>
+            <TextBlock Margin="0,0,0,8"
+                       FontSize="12"
+                       Foreground="#C62828"
+                       Text="{Binding NoteDraftErrorText}"
+                       TextWrapping="Wrap">
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding ShowNoteDraftError}" Value="True">
+                                <Setter Property="Visibility" Value="Visible" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+            <TextBlock Margin="0,0,0,12"
+                       FontSize="11"
+                       Foreground="#666"
+                       Text="备注绑定 ValidatesOnNotifyDataErrors（INotifyDataErrorInfo）；「确定」为 CTK 生成的 RelayCommand，与 CanExecute 联动；超长仅提示、不截断输入。"
+                       TextWrapping="Wrap" />
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+                <Button MinWidth="88"
+                        Margin="0,0,8,0"
+                        Command="{Binding CancelCommand}"
+                        Content="取消" />
+                <Button MinWidth="88"
+                        Command="{Binding ConfirmCommand}"
+                        Content="确定" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

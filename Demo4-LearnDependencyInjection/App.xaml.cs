@@ -1,7 +1,8 @@
-using System.Windows;
+using CommunityToolkit.Mvvm.DependencyInjection;
 using Demo4_LearnDependencyInjection.Model;
 using Demo4_LearnDependencyInjection.Service;
 using Microsoft.Extensions.DependencyInjection;
+using System.Windows;
 
 namespace Demo4_LearnDependencyInjection
 {
@@ -16,11 +17,14 @@ namespace Demo4_LearnDependencyInjection
             services.AddTransient<MainViewModel>();
             services.AddSingleton<MainWindow>();
             AppHost = services.BuildServiceProvider();
+
+            // 通过Ioc.Default 与 CommunityToolkit.Mvvm 框架 建立连接
+            Ioc.Default.ConfigureServices(AppHost);
         }
 
         protected override void OnStartup(StartupEventArgs e)
         {
-            var mainWindow = AppHost.GetRequiredService<MainWindow>();
+            var mainWindow = Ioc.Default.GetRequiredService<MainWindow>();
             mainWindow.Show();
             base.OnStartup(e);
         }

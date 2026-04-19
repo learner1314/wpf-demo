@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Demo4-LearnDependencyInjection")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+447e2bc1b53e79fd88535c9636ebca010ac368af")]
 [assembly: System.Reflection.AssemblyProductAttribute("Demo4-LearnDependencyInjection")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Demo4-LearnDependencyInjection")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

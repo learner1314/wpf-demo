@@ -1,8 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
-using Demo7_LearnEnterpriseWorkbench.Models;
 using Demo7_LearnEnterpriseWorkbench.Services;
 using System.Collections.ObjectModel;
-using System.Linq;
 
 namespace Demo7_LearnEnterpriseWorkbench.Models.ViewModels;
 

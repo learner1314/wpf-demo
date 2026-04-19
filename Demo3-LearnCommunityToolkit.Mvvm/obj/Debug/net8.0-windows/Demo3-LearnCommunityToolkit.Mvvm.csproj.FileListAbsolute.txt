@@ -21,3 +21,4 @@ E:\project\wpf\WpfApp1\Demo3-LearnCommunityToolkit.Mvvm\obj\Debug\net8.0-windows
 E:\project\wpf\WpfApp1\Demo3-LearnCommunityToolkit.Mvvm\obj\Debug\net8.0-windows\Demo3-LearnCommunityToolkit.Mvvm.pdb
 E:\project\wpf\WpfApp1\Demo3-LearnCommunityToolkit.Mvvm\obj\Debug\net8.0-windows\Demo3-LearnCommunityToolkit.Mvvm.genruntimeconfig.cache
 E:\project\wpf\WpfApp1\Demo3-LearnCommunityToolkit.Mvvm\obj\Debug\net8.0-windows\ref\Demo3-LearnCommunityToolkit.Mvvm.dll
+E:\project\wpf\WpfApp1\Demo3-LearnCommunityToolkit.Mvvm\obj\Debug\net8.0-windows\Demo3-LearnCommunityToolkit.Mvvm.sourcelink.json

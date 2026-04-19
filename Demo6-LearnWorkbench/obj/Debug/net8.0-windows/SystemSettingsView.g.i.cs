@@ -52,7 +52,7 @@ namespace Demo6_LearnWorkbench {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Demo6-LearnWorkbench;V1.0.0.0;component/systemsettingsview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Demo6-LearnWorkbench;component/systemsettingsview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\SystemSettingsView.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

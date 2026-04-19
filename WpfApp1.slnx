@@ -6,5 +6,6 @@
   <Project Path="Demo5-LearnHandyControl/Demo5-LearnHandyControl.csproj" Id="370efa2f-421b-4385-a553-7b3b24bcf494" />
   <Project Path="Demo6-LearnWorkbench/Demo6-LearnWorkbench.csproj" Id="b77120e3-3cc7-4369-b606-7213f70ac1e0" />
   <Project Path="Demo7-LearnEnterpriseWorkbench/Demo7-LearnEnterpriseWorkbench.csproj" />
-  <Project Path="WpfApp1/WpfApp1.csproj" Id="3d8f9ce1-16ed-4702-b31e-2a2db0bfdd94" />
+  <Project Path="Demo8-LearnPrism/Demo8-LearnPrism.csproj" Id="83143519-ef81-4468-a889-13710b1a3329" />
+  <Project Path="Demo9-LearnPrismAndCTK/Demo9-LearnPrismAndCTK.csproj" Id="3f2f8e57-2d77-439d-9f92-a0deb9cbceed" />
 </Solution>

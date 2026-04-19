@@ -30,3 +30,4 @@ E:\project\wpf\WpfApp1\Demo6-LearnWorkbench\obj\Debug\net8.0-windows\SystemSetti
 E:\project\wpf\WpfApp1\Demo6-LearnWorkbench\obj\Debug\net8.0-windows\UserCenterView.baml
 E:\project\wpf\WpfApp1\Demo6-LearnWorkbench\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
 E:\project\wpf\WpfApp1\Demo6-LearnWorkbench\obj\Debug\net8.0-windows\App.baml
+E:\project\wpf\WpfApp1\Demo6-LearnWorkbench\obj\Debug\net8.0-windows\Demo6-LearnWorkbench.sourcelink.json

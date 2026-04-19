@@ -3,40 +3,36 @@
   "WorkspaceRootPath": "E:\\project\\wpf\\WpfApp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\resources\\templates\\viewtemplates.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\resources\\templates\\viewtemplates.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{83143519-EF81-4468-A889-13710B1A3329}|Demo8-LearnPrism\\Demo8-LearnPrism.csproj|e:\\project\\wpf\\wpfapp1\\demo8-learnprism\\viewmodels\\aboutdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83143519-EF81-4468-A889-13710B1A3329}|Demo8-LearnPrism\\Demo8-LearnPrism.csproj|solutionrelative:demo8-learnprism\\viewmodels\\aboutdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\services\\viewtemplateregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\services\\viewtemplateregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\viewmodels\\aboutdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\viewmodels\\aboutdialogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\models\\viewmodels\\usercenterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\models\\viewmodels\\usercenterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\views\\systemsettingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\views\\systemsettingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\viewmodels\\operationdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\viewmodels\\operationdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\viewmodels\\usercenterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\viewmodels\\usercenterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\models\\viewmodels\\systemsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\models\\viewmodels\\systemsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\viewmodels\\systemsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\viewmodels\\systemsettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|e:\\project\\wpf\\wpfapp1\\demo7-learnenterpriseworkbench\\models\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21584A23-F9D6-03E4-FF60-532E44C605FC}|Demo7-LearnEnterpriseWorkbench\\Demo7-LearnEnterpriseWorkbench.csproj|solutionrelative:demo7-learnenterpriseworkbench\\models\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|e:\\project\\wpf\\wpfapp1\\demo9-learnprismandctk\\dialogs\\aboutdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3F2F8E57-2D77-439D-9F92-A0DEB9CBCEED}|Demo9-LearnPrismAndCTK\\Demo9-LearnPrismAndCTK.csproj|solutionrelative:demo9-learnprismandctk\\dialogs\\aboutdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -143,116 +139,103 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ViewTemplates.xaml",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Resources\\Templates\\ViewTemplates.xaml",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Resources\\Templates\\ViewTemplates.xaml",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Resources\\Templates\\ViewTemplates.xaml",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Resources\\Templates\\ViewTemplates.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-13T10:21:36.048Z",
+              "Title": "AboutDialogViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo8-LearnPrism\\ViewModels\\AboutDialogViewModel.cs",
+              "RelativeDocumentMoniker": "Demo8-LearnPrism\\ViewModels\\AboutDialogViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo8-LearnPrism\\ViewModels\\AboutDialogViewModel.cs",
+              "RelativeToolTip": "Demo8-LearnPrism\\ViewModels\\AboutDialogViewModel.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAywHAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:41:14.069Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "UserCenterViewModel.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\UserCenterViewModel.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\UserCenterViewModel.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\UserCenterViewModel.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\UserCenterViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T10:21:15.227Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ViewTemplateRegistrar.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Services\\ViewTemplateRegistrar.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Services\\ViewTemplateRegistrar.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Services\\ViewTemplateRegistrar.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Services\\ViewTemplateRegistrar.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwCsAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T10:20:29.407Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml",
+              "Title": "SystemSettingsView.xaml",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\Views\\SystemSettingsView.xaml",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\Views\\SystemSettingsView.xaml",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\Views\\SystemSettingsView.xaml",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\Views\\SystemSettingsView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-13T08:19:09.165Z",
+              "WhenOpened": "2026-04-19T09:29:02.406Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainViewModel.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\MainViewModel.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\MainViewModel.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\MainViewModel.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\MainViewModel.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwCgAAAAzAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "UserCenterViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\UserCenterViewModel.cs",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\ViewModels\\UserCenterViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\UserCenterViewModel.cs",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\ViewModels\\UserCenterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T08:12:44.74Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T08:12:36.572Z",
+              "WhenOpened": "2026-04-19T09:27:43.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "SystemSettingsViewModel.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\SystemSettingsViewModel.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\SystemSettingsViewModel.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\SystemSettingsViewModel.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Models\\ViewModels\\SystemSettingsViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\SystemSettingsViewModel.cs",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\ViewModels\\SystemSettingsViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\SystemSettingsViewModel.cs",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\ViewModels\\SystemSettingsViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T08:08:34.491Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NavigationService.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Services\\NavigationService.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\Services\\NavigationService.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\Services\\NavigationService.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\Services\\NavigationService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T08:07:51.557Z",
+              "WhenOpened": "2026-04-19T09:27:43.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\App.xaml.cs",
-              "RelativeDocumentMoniker": "Demo7-LearnEnterpriseWorkbench\\App.xaml.cs",
-              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo7-LearnEnterpriseWorkbench\\App.xaml.cs",
-              "RelativeToolTip": "Demo7-LearnEnterpriseWorkbench\\App.xaml.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAwwCQAAAA2AAAAAAAAAA==",
+              "Title": "OperationDashboardViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\OperationDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\ViewModels\\OperationDashboardViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\OperationDashboardViewModel.cs",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\ViewModels\\OperationDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T07:56:47.456Z",
+              "WhenOpened": "2026-04-19T09:27:42.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:27:40.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AboutDialogViewModel.cs",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\AboutDialogViewModel.cs",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\ViewModels\\AboutDialogViewModel.cs",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\ViewModels\\AboutDialogViewModel.cs",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\ViewModels\\AboutDialogViewModel.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwGEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:09:18.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutDialog.xaml",
+              "DocumentMoniker": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\Dialogs\\AboutDialog.xaml",
+              "RelativeDocumentMoniker": "Demo9-LearnPrismAndCTK\\Dialogs\\AboutDialog.xaml",
+              "ToolTip": "E:\\project\\wpf\\WpfApp1\\Demo9-LearnPrismAndCTK\\Dialogs\\AboutDialog.xaml",
+              "RelativeToolTip": "Demo9-LearnPrismAndCTK\\Dialogs\\AboutDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T09:24:41.063Z",
               "EditorCaption": ""
             }
           ]

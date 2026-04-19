@@ -45,3 +45,41 @@
 		核心就一句：这些成员不是手写的，是「源代码生成」在编译/分析阶段加进同一个 partial 类型里的
 		用 纯 VS 写 C# 时：持续分析主要在 devenv.exe（及少量 Service Hub 子进程）里；真正编译时更容易额外看到 MSBuild、VBCSCompiler。
 		没有义务、也通常 看不到 一个叫 Roslyn 的单独进程名——Roslyn 是 VS 里用的技术栈名称，不是任务管理器里的标准进程名
+
+# 技术点汇总
+	VM：ObservableObject （支持属性变更通知）
+	属性：[ObservableProperty]
+	属性：[NotifyPropertyChangedFor] 可以指定当某个属性变化时，通知另一个属性也要更新（例如 IsBusy 变化时通知 SearchCommand 的 CanExecute 也要重新评估）。
+	命令：[RelayCommand]
+	命令生成规则：方法名 FooAsync → 属性名 FooCommand
+	命令执行期间自动禁用：SearchCommand 在 SearchAsync 执行时自动禁用，防止重复点击。
+	属性：[NotifyCanExecuteChangedFor] 可以指定当某个属性变化时，通知一个或多个命令的 CanExecute 需要重新评估（例如 IsBusy 变化时通知 SearchCommand 的 CanExecute 也要重新评估）。
+	VM: ObservableValidator （支持数据验证）
+	属性：[ObservableProperty] + [Required]/[EmailAddress]/[MinLength(6)]  等数据注解 
+	属性：[NotifyDataErrorsChangedFor] 可以指定当某个属性变化时，通知 UI 进行数据验证（例如 IsBusy 变化时通知 UI 重新验证）。
+	订阅发布： Messenger分弱引用和强引用，弱引用不会造成内存泄漏，适合跨 VM 通信
+		[ObservableProperty] private string _message;
+		[RelayCommand] private void SendMessage() => WeakReferenceMessenger.Default.Send(Message);
+		// 其他地方订阅：
+		WeakReferenceMessenger.Default.Register<YourViewModel, string>(this, (r, m) => { /* 收到消息 m */ });
+	IOC：
+		在 App.xaml.cs 里注册服务和 ViewModel：
+		services.AddTransient<MainViewModel>();
+		services.AddTransient<OtherViewModel>();
+	Ioc.Default的两个作用：
+		1. 作为全局访问点，方便在任何地方通过 Ioc.Default.GetService<T>() 获取已注册的服务或 ViewModel 实例。(尤其是vm在仅有有参构造函数时，不适应dataTemplate隐式加载场景)
+		2. ViewModelLocator的使用
+			public class ViewModelLocator
+			{
+				// 当 XAML 请求 MainVM 时，Ioc.Default 回去容器中查找
+				// 容器发现 MainViewModel 构造函数需要 IWeatherService，
+				// 就会自动把刚才注册的 WeatherService 实例塞进去。
+				public MainViewModel MainVM => Ioc.Default.GetRequiredService<MainViewModel>();
+			}
+			在 XAML 里通过 DataContext="{Binding Source={x:Static Ioc.Default}, Path=MainViewModel}" 获取实例。
+	App.Current的重新定义：
+		public partial class App : Application
+		{
+			// 重新定义 Current 属性，直接返回 App 类型，避免每次都要强转
+			public new static App Current => (App)Application.Current;
+		}

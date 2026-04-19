@@ -52,8 +52,8 @@ namespace Demo7_LearnEnterpriseWorkbench {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Demo7-LearnEnterpriseWorkbench;V1.0.0.0;component/views/pages/operationdashboard" +
-                    "view.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Demo7-LearnEnterpriseWorkbench;component/views/pages/operationdashboardview.xaml" +
+                    "", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\..\Views\Pages\OperationDashboardView.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

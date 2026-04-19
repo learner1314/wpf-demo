@@ -18,3 +18,4 @@ E:\project\wpf\WpfApp1\demo2-LearnDataBing\obj\Debug\net8.0-windows\refint\demo2
 E:\project\wpf\WpfApp1\demo2-LearnDataBing\obj\Debug\net8.0-windows\demo2-LearnDataBing.pdb
 E:\project\wpf\WpfApp1\demo2-LearnDataBing\obj\Debug\net8.0-windows\demo2-LearnDataBing.genruntimeconfig.cache
 E:\project\wpf\WpfApp1\demo2-LearnDataBing\obj\Debug\net8.0-windows\ref\demo2-LearnDataBing.dll
+E:\project\wpf\WpfApp1\demo2-LearnDataBing\obj\Debug\net8.0-windows\demo2-LearnDataBing.sourcelink.json

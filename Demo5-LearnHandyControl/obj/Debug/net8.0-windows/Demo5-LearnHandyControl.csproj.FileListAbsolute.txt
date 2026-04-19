@@ -25,3 +25,4 @@ E:\project\wpf\WpfApp1\Demo5-LearnHandyControl\obj\Debug\net8.0-windows\Demo5-Le
 E:\project\wpf\WpfApp1\Demo5-LearnHandyControl\obj\Debug\net8.0-windows\ref\Demo5-LearnHandyControl.dll
 E:\project\wpf\WpfApp1\Demo5-LearnHandyControl\bin\Debug\net8.0-windows\HandyControl.dll
 E:\project\wpf\WpfApp1\Demo5-LearnHandyControl\obj\Debug\net8.0-windows\App.baml
+E:\project\wpf\WpfApp1\Demo5-LearnHandyControl\obj\Debug\net8.0-windows\Demo5-LearnHandyControl.sourcelink.json
